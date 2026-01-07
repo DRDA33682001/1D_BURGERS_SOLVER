@@ -149,7 +149,7 @@ $$\left.\frac{\partial^2 u}{\partial x^2}\right|_i = \frac{-u_{i+2} + 16u_{i+1} 
 
 | Criterion | Why Fourth Order Central Differences? |
 |:----------|:--------------------------------------|
-| **Accuracy** | Fourth order accuracy ($\mathcal{O}(\Delta x^4)$) provides significantly smaller truncation errors than second order schemes, enabling accurate solutions on coarser grids. |
+| **Accuracy** | Fourth order accuracy (O(Δx⁴)) provides significantly smaller truncation errors than second order schemes, enabling accurate solutions on coarser grids. |
 | **Efficiency** | Higher accuracy per grid point reduces computational cost for a given error tolerance. |
 | **Non-dissipative** | Central differences introduce no numerical dissipation, preserving wave amplitudes. This is critical for accurately capturing nonlinear steepening. |
 | **Symmetric** | The symmetric stencil is natural for periodic boundary conditions and introduces no directional bias. |
